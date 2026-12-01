@@ -1,0 +1,34 @@
+{
+  "name": "OarVolt Updates",
+  "identifier": "md.visotchi.oarvolt.updates",
+  "sourceURL": "https://raw.githubusercontent.com/pRike1/OarVolt-Updates/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/pRike1/OarVolt-Updates/main/icon.png",
+  "apps": [
+    {
+      "name": "OarVolt",
+      "bundleIdentifier": "md.visotchi.RowingPace",
+      "developerName": "OarVolt",
+      "subtitle": "Rowing training and performance monitoring",
+      "localizedDescription": "Training and performance monitoring for rowing coaches and athletes. Manage groups and training plans, connect to Concept2 PM5 and review training results.",
+      "iconURL": "https://raw.githubusercontent.com/pRike1/OarVolt-Updates/main/icon.png",
+      "tintColor": "#4578D9",
+      "versions": [
+        {
+          "version": "0.8.10",
+          "buildVersion": "20",
+          "date": "2026-12-01",
+          "localizedDescription": "Initial public test release. Coach and athlete accounts, training plans, group management, Concept2 PM5 connectivity and training results.",
+          "downloadURL": "https://github.com/pRike1/OarVolt-Updates/releases/download/v0.8.10/OarVolt_0.8.10.ipa",
+          "size": 921780,
+          "sha256": "88d3adcd8c2a588ca91d2456339d251d8b92ec8cbcab19cd59350e0d60a39fe5"
+        }
+      ],
+      "version": "0.8.10",
+      "versionDate": "2026-12-01",
+      "versionDescription": "Initial public test release. Coach and athlete accounts, training plans, group management, Concept2 PM5 connectivity and training results.",
+      "downloadURL": "https://github.com/pRike1/OarVolt-Updates/releases/download/v0.8.10/OarVolt_0.8.10.ipa",
+      "size": 921780
+    }
+  ],
+  "news": []
+}
